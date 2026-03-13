@@ -1,0 +1,9 @@
+.venv/
+venv/
+__pycache__/
+DS_Store
+x*.dylib
+*.so
+*.pt
+*.pth
+
